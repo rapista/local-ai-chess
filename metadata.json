@@ -1,0 +1,6 @@
+{
+  "name": "Retro 8-Bit Chess vs Gemma",
+  "description": "An interactive 8-bit retro arcade chess experience. Play against your local Gemma model (via LM Studio) or a built-in chess AI, complete with 8-bit synthesized sound effects, customizable CRT shaders, and screen shake impacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
